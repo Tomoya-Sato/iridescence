@@ -52,8 +52,8 @@ std::string find_file(const std::string& hint, const std::string& path) {
     std::filesystem::recursive_directory_iterator end;
 
     for (; itr != end; itr++) {
-      if (itr->path().string().find(path) != std::string::npos) {
-        std::string found = itr->path().string();
+      std::string found = itr->path().generic_string();
+      if (found.find(path) != std::string::npos) {
         return found.substr(0, found.size() - path.size() - 1);
       }
     }

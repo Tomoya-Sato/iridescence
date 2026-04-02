@@ -1,0 +1,12 @@
+[project]
+name = "iridescence"
+version = "1.0.1"
+description = "3D visualization library for rapid prototyping"
+channels = ["conda-forge"]
+platforms = ["win-64"]
+
+[dependencies]
+cmake = ">=3.16"
+ninja = "*"
+colcon-common-extensions = "*"
+colcon-cmake = "*"

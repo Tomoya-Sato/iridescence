@@ -269,6 +269,10 @@ if(BUILD_EXAMPLES)
 
     endif()
 
+    if(${example_name} STREQUAL "ext_model_viewer" AND NOT ${assimp_FOUND})
+      continue()
+    endif()
+
     add_executable(${example_name}
       ${example_src}
     )

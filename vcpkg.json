@@ -1,0 +1,11 @@
+{
+  "name": "iridescence",
+  "version": "1.0.1",
+  "dependencies": [
+    "glm",
+    "glfw3",
+    "eigen3",
+    "libpng",
+    "libjpeg-turbo"
+  ]
+}
